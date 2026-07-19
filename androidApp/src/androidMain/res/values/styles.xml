@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Splash Screen Theme. -->
+    <style name="Theme.Splash" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowBackground">@drawable/splash_background</item>
+        <item name="android:statusBarColor">#1A1A1A</item>
+        <!-- For Android 12+ compatibility to hide the default splash icon if core-splashscreen isn't used -->
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/splash_background</item>
+    </style>
+</resources>

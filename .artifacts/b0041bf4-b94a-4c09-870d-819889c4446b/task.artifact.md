@@ -1,0 +1,6 @@
+- [x] Fix unresolved reference in `TodoScreen.kt`
+    - [x] Create implementation plan
+    - [x] Update `TodoScreen.kt` to use `SwipeToDismiss` API
+- [x] Verify fix
+    - [x] Compile `:shared` module
+- [x] Create walkthrough
